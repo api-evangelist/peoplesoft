@@ -1,3 +1,4 @@
+name: PeopleSoft API Plans
 specification: API Commons Plans
 specificationVersion: '0.1'
 schema: https://raw.githubusercontent.com/api-evangelist/interface-research/main/schema/api-commons.yml#/$defs/Plans
@@ -52,7 +53,7 @@ maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - subscription
