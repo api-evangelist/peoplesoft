@@ -9,41 +9,41 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   arazzo/peoplesoft-approval-process-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-component-upsert-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-customer-case-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-employee-payroll-review-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-env-provision-notify-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-financial-period-review-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-pivot-grid-dashboard-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-query-export-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-recruiting-apply-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-scheduled-process-poll-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-search-reindex-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/peoplesoft-student-enrollment-review-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   authentication/peoplesoft-authentication.yml:
     method: derived
     evidence: declared in the artifact
@@ -542,6 +542,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -603,6 +606,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   marketplaces/peoplesoft-marketplaces.yml:
@@ -809,6 +815,120 @@ artifacts:
   openapi/peoplesoft-updates-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/peoplesoft-accounts-payable-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-accounts-receivable-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-admissions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-analytics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-approvals-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-benefits-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-branding-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-budgets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-candidates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-cases-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-chatbot-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-component-interfaces-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-content-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-customers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-employees-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-enrollment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-environments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-expenses-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-financial-aid-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-forecasts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-general-ledger-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-inventory-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-jobs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-notifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-orders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-payroll-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-pivot-grids-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-processes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-procurement-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-queries-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-resources-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-sales-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-service-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-services-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-students-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-templates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/peoplesoft-updates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/peoplesoft-packages.yml:
     method: unknown
     evidence: no authorship recorded
